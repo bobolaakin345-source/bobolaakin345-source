@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm AkinOnChain 👋
 
-<!--
-**bobolaakin345-source/bobolaakin345-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Smart Contract Developer in Training | Solidity | Foundry | Web3
 
-Here are some ideas to get you started:
+I'm a blockchain developer in training, passionate about Ethereum, smart contracts and decentralised applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my skills through hands-on projects and continuous learning.
+
+### 🛠️ Technologies I'm Learning
+- Solidity
+- Foundry
+- Ethereum
+- Smart Contract Development
+- OpenZeppelin
+- Chainlink
+
+### 🚀 Projects
+- FundMe – Solidity crowdfunding smart contract.
+- Foundry Lottery – Decentralised lottery using Chainlink VRF and Automation.
+- ERC20 Token – Token development using Solidity and OpenZeppelin.
+- DeFi Stablecoin – Decentralised stablecoin protocol.
+- Merkle Airdrop – Merkle proof-based token distribution.
+
+### 🎯 My Goals
+- Become a skilled smart contract developer.
+- Build secure and useful blockchain applications.
+- Contribute to open-source Web3 projects.
+- Connect and collaborate with blockchain developers.
+
+### 🤝 Let's Connect
+I'm open to learning, collaboration, feedback and opportunities in Web3.
+
+**Let's build the decentralised future!**
